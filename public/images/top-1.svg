@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="200" viewBox="0 0 300 200">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a001a"/>
+      <stop offset="100%" style="stop-color:#1a003a"/>
+    </linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="1"/></filter>
+  </defs>
+  <rect width="300" height="200" fill="url(#g)"/>
+
+  <!-- Decorative circles -->
+  <circle cx="45" cy="40" r="36" fill="#c084fc" opacity="0.06"/>
+  <circle cx="255" cy="160" r="44" fill="#c084fc" opacity="0.05"/>
+  <circle cx="150" cy="100" r="70" fill="none" stroke="#c084fc" stroke-width="1" opacity="0.12"/>
+  <circle cx="150" cy="100" r="56" fill="none" stroke="#c084fc" stroke-width="0.5" opacity="0.08"/>
+
+  <!-- Grid lines -->
+  <line x1="0" y1="0" x2="0" y2="200" stroke="#c084fc" stroke-width="0.3" opacity="0.07"/><line x1="37" y1="0" x2="37" y2="200" stroke="#c084fc" stroke-width="0.3" opacity="0.07"/><line x1="75" y1="0" x2="75" y2="200" stroke="#c084fc" stroke-width="0.3" opacity="0.07"/><line x1="112" y1="0" x2="112" y2="200" stroke="#c084fc" stroke-width="0.3" opacity="0.07"/><line x1="150" y1="0" x2="150" y2="200" stroke="#c084fc" stroke-width="0.3" opacity="0.07"/><line x1="187" y1="0" x2="187" y2="200" stroke="#c084fc" stroke-width="0.3" opacity="0.07"/><line x1="225" y1="0" x2="225" y2="200" stroke="#c084fc" stroke-width="0.3" opacity="0.07"/><line x1="262" y1="0" x2="262" y2="200" stroke="#c084fc" stroke-width="0.3" opacity="0.07"/><line x1="300" y1="0" x2="300" y2="200" stroke="#c084fc" stroke-width="0.3" opacity="0.07"/>
+  <line x1="0" y1="0" x2="300" y2="0" stroke="#c084fc" stroke-width="0.3" opacity="0.07"/><line x1="0" y1="33" x2="300" y2="33" stroke="#c084fc" stroke-width="0.3" opacity="0.07"/><line x1="0" y1="66" x2="300" y2="66" stroke="#c084fc" stroke-width="0.3" opacity="0.07"/><line x1="0" y1="100" x2="300" y2="100" stroke="#c084fc" stroke-width="0.3" opacity="0.07"/><line x1="0" y1="133" x2="300" y2="133" stroke="#c084fc" stroke-width="0.3" opacity="0.07"/><line x1="0" y1="166" x2="300" y2="166" stroke="#c084fc" stroke-width="0.3" opacity="0.07"/><line x1="0" y1="200" x2="300" y2="200" stroke="#c084fc" stroke-width="0.3" opacity="0.07"/>
+
+  <!-- Star dots -->
+  <circle cx="30" cy="20" r="1.5" fill="#c084fc" opacity="0.3"/><circle cx="66" cy="36" r="1.5" fill="#c084fc" opacity="0.4"/><circle cx="101" cy="52" r="1.5" fill="#c084fc" opacity="0.5"/><circle cx="138" cy="20" r="1.5" fill="#c084fc" opacity="0.3"/><circle cx="174" cy="36" r="1.5" fill="#c084fc" opacity="0.4"/><circle cx="210" cy="52" r="1.5" fill="#c084fc" opacity="0.5"/><circle cx="245" cy="20" r="1.5" fill="#c084fc" opacity="0.3"/><circle cx="282" cy="36" r="1.5" fill="#c084fc" opacity="0.4"/><circle cx="318" cy="52" r="1.5" fill="#c084fc" opacity="0.5"/><circle cx="354" cy="20" r="1.5" fill="#c084fc" opacity="0.3"/><circle cx="390" cy="36" r="1.5" fill="#c084fc" opacity="0.4"/><circle cx="426" cy="52" r="1.5" fill="#c084fc" opacity="0.5"/>
+
+  <!-- Corner accents -->
+  <line x1="20" y1="20" x2="60" y2="20" stroke="#c084fc" stroke-width="2" opacity="0.6"/>
+  <line x1="20" y1="20" x2="20" y2="60" stroke="#c084fc" stroke-width="2" opacity="0.6"/>
+  <line x1="280" y1="20" x2="240" y2="20" stroke="#c084fc" stroke-width="2" opacity="0.6"/>
+  <line x1="280" y1="20" x2="280" y2="60" stroke="#c084fc" stroke-width="2" opacity="0.6"/>
+  <line x1="20" y1="180" x2="60" y2="180" stroke="#c084fc" stroke-width="2" opacity="0.6"/>
+  <line x1="20" y1="180" x2="20" y2="140" stroke="#c084fc" stroke-width="2" opacity="0.6"/>
+  <line x1="280" y1="180" x2="240" y2="180" stroke="#c084fc" stroke-width="2" opacity="0.6"/>
+  <line x1="280" y1="180" x2="280" y2="140" stroke="#c084fc" stroke-width="2" opacity="0.6"/>
+
+  <!-- Japanese kanji watermark -->
+  <text x="150" y="120" text-anchor="middle" font-family="serif" font-size="110" fill="#c084fc" opacity="0.04">桜</text>
+
+  <!-- Horizontal rule -->
+  <line x1="45" y1="60" x2="255" y2="60" stroke="#c084fc" stroke-width="0.5" opacity="0.3"/>
+  <line x1="45" y1="155" x2="255" y2="155" stroke="#c084fc" stroke-width="0.5" opacity="0.3"/>
+
+  <!-- Main title -->
+  <text x="150" y="100" text-anchor="middle" font-family="Georgia, serif" font-size="52" font-weight="bold" fill="white" opacity="0.92" letter-spacing="4">UNRAVEL</text>
+
+  <!-- Subtitle -->
+  <text x="150" y="138" text-anchor="middle" font-family="monospace" font-size="10" fill="#c084fc" opacity="0.85" letter-spacing="3">Tokyo Ghoul</text>
+
+  <!-- Bottom tag -->
+  <rect x="100" y="156" width="100" height="22" fill="#c084fc" opacity="0.15" rx="2"/>
+  <text x="150" y="172" text-anchor="middle" font-family="monospace" font-size="9" fill="#c084fc" opacity="0.7" letter-spacing="2">SAKURASTATIC.COM</text>
+</svg>

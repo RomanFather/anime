@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="580" viewBox="0 0 900 580">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#1a1000"/>
+      <stop offset="100%" style="stop-color:#3a2800"/>
+    </linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="1"/></filter>
+  </defs>
+  <rect width="900" height="580" fill="url(#g)"/>
+
+  <!-- Decorative circles -->
+  <circle cx="135" cy="116" r="104" fill="#d4a017" opacity="0.06"/>
+  <circle cx="765" cy="464" r="127" fill="#d4a017" opacity="0.05"/>
+  <circle cx="450" cy="290" r="203" fill="none" stroke="#d4a017" stroke-width="1" opacity="0.12"/>
+  <circle cx="450" cy="290" r="162" fill="none" stroke="#d4a017" stroke-width="0.5" opacity="0.08"/>
+
+  <!-- Grid lines -->
+  <line x1="0" y1="0" x2="0" y2="580" stroke="#d4a017" stroke-width="0.3" opacity="0.07"/><line x1="112" y1="0" x2="112" y2="580" stroke="#d4a017" stroke-width="0.3" opacity="0.07"/><line x1="225" y1="0" x2="225" y2="580" stroke="#d4a017" stroke-width="0.3" opacity="0.07"/><line x1="337" y1="0" x2="337" y2="580" stroke="#d4a017" stroke-width="0.3" opacity="0.07"/><line x1="450" y1="0" x2="450" y2="580" stroke="#d4a017" stroke-width="0.3" opacity="0.07"/><line x1="562" y1="0" x2="562" y2="580" stroke="#d4a017" stroke-width="0.3" opacity="0.07"/><line x1="675" y1="0" x2="675" y2="580" stroke="#d4a017" stroke-width="0.3" opacity="0.07"/><line x1="787" y1="0" x2="787" y2="580" stroke="#d4a017" stroke-width="0.3" opacity="0.07"/><line x1="900" y1="0" x2="900" y2="580" stroke="#d4a017" stroke-width="0.3" opacity="0.07"/>
+  <line x1="0" y1="0" x2="900" y2="0" stroke="#d4a017" stroke-width="0.3" opacity="0.07"/><line x1="0" y1="96" x2="900" y2="96" stroke="#d4a017" stroke-width="0.3" opacity="0.07"/><line x1="0" y1="193" x2="900" y2="193" stroke="#d4a017" stroke-width="0.3" opacity="0.07"/><line x1="0" y1="290" x2="900" y2="290" stroke="#d4a017" stroke-width="0.3" opacity="0.07"/><line x1="0" y1="386" x2="900" y2="386" stroke="#d4a017" stroke-width="0.3" opacity="0.07"/><line x1="0" y1="483" x2="900" y2="483" stroke="#d4a017" stroke-width="0.3" opacity="0.07"/><line x1="0" y1="580" x2="900" y2="580" stroke="#d4a017" stroke-width="0.3" opacity="0.07"/>
+
+  <!-- Star dots -->
+  <circle cx="90" cy="58" r="1.5" fill="#d4a017" opacity="0.3"/><circle cx="198" cy="104" r="1.5" fill="#d4a017" opacity="0.4"/><circle cx="306" cy="150" r="1.5" fill="#d4a017" opacity="0.5"/><circle cx="413" cy="58" r="1.5" fill="#d4a017" opacity="0.3"/><circle cx="522" cy="104" r="1.5" fill="#d4a017" opacity="0.4"/><circle cx="630" cy="150" r="1.5" fill="#d4a017" opacity="0.5"/><circle cx="738" cy="58" r="1.5" fill="#d4a017" opacity="0.3"/><circle cx="846" cy="104" r="1.5" fill="#d4a017" opacity="0.4"/><circle cx="954" cy="150" r="1.5" fill="#d4a017" opacity="0.5"/><circle cx="1062" cy="58" r="1.5" fill="#d4a017" opacity="0.3"/><circle cx="1170" cy="104" r="1.5" fill="#d4a017" opacity="0.4"/><circle cx="1278" cy="150" r="1.5" fill="#d4a017" opacity="0.5"/>
+
+  <!-- Corner accents -->
+  <line x1="20" y1="20" x2="60" y2="20" stroke="#d4a017" stroke-width="2" opacity="0.6"/>
+  <line x1="20" y1="20" x2="20" y2="60" stroke="#d4a017" stroke-width="2" opacity="0.6"/>
+  <line x1="880" y1="20" x2="840" y2="20" stroke="#d4a017" stroke-width="2" opacity="0.6"/>
+  <line x1="880" y1="20" x2="880" y2="60" stroke="#d4a017" stroke-width="2" opacity="0.6"/>
+  <line x1="20" y1="560" x2="60" y2="560" stroke="#d4a017" stroke-width="2" opacity="0.6"/>
+  <line x1="20" y1="560" x2="20" y2="520" stroke="#d4a017" stroke-width="2" opacity="0.6"/>
+  <line x1="880" y1="560" x2="840" y2="560" stroke="#d4a017" stroke-width="2" opacity="0.6"/>
+  <line x1="880" y1="560" x2="880" y2="520" stroke="#d4a017" stroke-width="2" opacity="0.6"/>
+
+  <!-- Japanese kanji watermark -->
+  <text x="450" y="348" text-anchor="middle" font-family="serif" font-size="319" fill="#d4a017" opacity="0.04">桜</text>
+
+  <!-- Horizontal rule -->
+  <line x1="135" y1="250" x2="765" y2="250" stroke="#d4a017" stroke-width="0.5" opacity="0.3"/>
+  <line x1="135" y1="345" x2="765" y2="345" stroke="#d4a017" stroke-width="0.5" opacity="0.3"/>
+
+  <!-- Main title -->
+  <text x="450" y="290" text-anchor="middle" font-family="Georgia, serif" font-size="52" font-weight="bold" fill="white" opacity="0.92" letter-spacing="4">NAOKO YAMADA</text>
+
+  <!-- Subtitle -->
+  <text x="450" y="328" text-anchor="middle" font-family="monospace" font-size="16" fill="#d4a017" opacity="0.85" letter-spacing="3">Director Spotlight</text>
+
+  <!-- Bottom tag -->
+  <rect x="400" y="536" width="100" height="22" fill="#d4a017" opacity="0.15" rx="2"/>
+  <text x="450" y="552" text-anchor="middle" font-family="monospace" font-size="9" fill="#d4a017" opacity="0.7" letter-spacing="2">SAKURASTATIC.COM</text>
+</svg>

@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="700" viewBox="0 0 1400 700">
+  <defs>
+    <linearGradient id="g" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" style="stop-color:#0a0a1a"/>
+      <stop offset="100%" style="stop-color:#1a1a3a"/>
+    </linearGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="1"/></filter>
+  </defs>
+  <rect width="1400" height="700" fill="url(#g)"/>
+
+  <!-- Decorative circles -->
+  <circle cx="210" cy="140" r="126" fill="#ff6b6b" opacity="0.06"/>
+  <circle cx="1190" cy="560" r="154" fill="#ff6b6b" opacity="0.05"/>
+  <circle cx="700" cy="350" r="244" fill="none" stroke="#ff6b6b" stroke-width="1" opacity="0.12"/>
+  <circle cx="700" cy="350" r="196" fill="none" stroke="#ff6b6b" stroke-width="0.5" opacity="0.08"/>
+
+  <!-- Grid lines -->
+  <line x1="0" y1="0" x2="0" y2="700" stroke="#ff6b6b" stroke-width="0.3" opacity="0.07"/><line x1="175" y1="0" x2="175" y2="700" stroke="#ff6b6b" stroke-width="0.3" opacity="0.07"/><line x1="350" y1="0" x2="350" y2="700" stroke="#ff6b6b" stroke-width="0.3" opacity="0.07"/><line x1="525" y1="0" x2="525" y2="700" stroke="#ff6b6b" stroke-width="0.3" opacity="0.07"/><line x1="700" y1="0" x2="700" y2="700" stroke="#ff6b6b" stroke-width="0.3" opacity="0.07"/><line x1="875" y1="0" x2="875" y2="700" stroke="#ff6b6b" stroke-width="0.3" opacity="0.07"/><line x1="1050" y1="0" x2="1050" y2="700" stroke="#ff6b6b" stroke-width="0.3" opacity="0.07"/><line x1="1225" y1="0" x2="1225" y2="700" stroke="#ff6b6b" stroke-width="0.3" opacity="0.07"/><line x1="1400" y1="0" x2="1400" y2="700" stroke="#ff6b6b" stroke-width="0.3" opacity="0.07"/>
+  <line x1="0" y1="0" x2="1400" y2="0" stroke="#ff6b6b" stroke-width="0.3" opacity="0.07"/><line x1="0" y1="116" x2="1400" y2="116" stroke="#ff6b6b" stroke-width="0.3" opacity="0.07"/><line x1="0" y1="233" x2="1400" y2="233" stroke="#ff6b6b" stroke-width="0.3" opacity="0.07"/><line x1="0" y1="350" x2="1400" y2="350" stroke="#ff6b6b" stroke-width="0.3" opacity="0.07"/><line x1="0" y1="466" x2="1400" y2="466" stroke="#ff6b6b" stroke-width="0.3" opacity="0.07"/><line x1="0" y1="583" x2="1400" y2="583" stroke="#ff6b6b" stroke-width="0.3" opacity="0.07"/><line x1="0" y1="700" x2="1400" y2="700" stroke="#ff6b6b" stroke-width="0.3" opacity="0.07"/>
+
+  <!-- Star dots -->
+  <circle cx="140" cy="70" r="1.5" fill="#ff6b6b" opacity="0.3"/><circle cx="308" cy="126" r="1.5" fill="#ff6b6b" opacity="0.4"/><circle cx="475" cy="182" r="1.5" fill="#ff6b6b" opacity="0.5"/><circle cx="644" cy="70" r="1.5" fill="#ff6b6b" opacity="0.3"/><circle cx="812" cy="126" r="1.5" fill="#ff6b6b" opacity="0.4"/><circle cx="979" cy="182" r="1.5" fill="#ff6b6b" opacity="0.5"/><circle cx="1148" cy="70" r="1.5" fill="#ff6b6b" opacity="0.3"/><circle cx="1316" cy="126" r="1.5" fill="#ff6b6b" opacity="0.4"/><circle cx="1484" cy="182" r="1.5" fill="#ff6b6b" opacity="0.5"/><circle cx="1652" cy="70" r="1.5" fill="#ff6b6b" opacity="0.3"/><circle cx="1820" cy="126" r="1.5" fill="#ff6b6b" opacity="0.4"/><circle cx="1988" cy="182" r="1.5" fill="#ff6b6b" opacity="0.5"/>
+
+  <!-- Corner accents -->
+  <line x1="20" y1="20" x2="60" y2="20" stroke="#ff6b6b" stroke-width="2" opacity="0.6"/>
+  <line x1="20" y1="20" x2="20" y2="60" stroke="#ff6b6b" stroke-width="2" opacity="0.6"/>
+  <line x1="1380" y1="20" x2="1340" y2="20" stroke="#ff6b6b" stroke-width="2" opacity="0.6"/>
+  <line x1="1380" y1="20" x2="1380" y2="60" stroke="#ff6b6b" stroke-width="2" opacity="0.6"/>
+  <line x1="20" y1="680" x2="60" y2="680" stroke="#ff6b6b" stroke-width="2" opacity="0.6"/>
+  <line x1="20" y1="680" x2="20" y2="640" stroke="#ff6b6b" stroke-width="2" opacity="0.6"/>
+  <line x1="1380" y1="680" x2="1340" y2="680" stroke="#ff6b6b" stroke-width="2" opacity="0.6"/>
+  <line x1="1380" y1="680" x2="1380" y2="640" stroke="#ff6b6b" stroke-width="2" opacity="0.6"/>
+
+  <!-- Japanese kanji watermark -->
+  <text x="700" y="420" text-anchor="middle" font-family="serif" font-size="385" fill="#ff6b6b" opacity="0.04">桜</text>
+
+  <!-- Horizontal rule -->
+  <line x1="210" y1="310" x2="1190" y2="310" stroke="#ff6b6b" stroke-width="0.5" opacity="0.3"/>
+  <line x1="210" y1="405" x2="1190" y2="405" stroke="#ff6b6b" stroke-width="0.5" opacity="0.3"/>
+
+  <!-- Main title -->
+  <text x="700" y="350" text-anchor="middle" font-family="Georgia, serif" font-size="52" font-weight="bold" fill="white" opacity="0.92" letter-spacing="4">ANIME WORLD</text>
+
+  <!-- Subtitle -->
+  <text x="700" y="388" text-anchor="middle" font-family="monospace" font-size="25" fill="#ff6b6b" opacity="0.85" letter-spacing="3">✦ SAKURA STATIC ✦</text>
+
+  <!-- Bottom tag -->
+  <rect x="650" y="656" width="100" height="22" fill="#ff6b6b" opacity="0.15" rx="2"/>
+  <text x="700" y="672" text-anchor="middle" font-family="monospace" font-size="9" fill="#ff6b6b" opacity="0.7" letter-spacing="2">SAKURASTATIC.COM</text>
+</svg>
